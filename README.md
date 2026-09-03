@@ -1,4 +1,4 @@
-#CoDE-HuB
+CoDE-HuB
 
 # React + Vite
 
